@@ -186,7 +186,6 @@ function createWarning ({ name, code, message, unlimited = false } = {}) {
  * @property {function} spyWarning - Spy a warning item.
  * @property {ProcessWarning} processWarning - Represents the process warning functionality.
  */
-const out = { createWarning, createDeprecation, spyWarning }
-module.exports = out
-module.exports.default = out
-module.exports.processWarning = out
+module.exports = { createWarning, createDeprecation, spyWarning }
+module.exports.default = module.exports
+module.exports.processWarning = module.exports
